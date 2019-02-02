@@ -1,0 +1,1 @@
+[All you need](https://rickandmorty.fandom.com/wiki/Rickipedia)
